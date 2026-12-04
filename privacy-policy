@@ -8,7 +8,7 @@ We do not require players to provide their name, email address, phone number, or
 However, Zatasha and the third-party services used in the game may process certain information such as IP address, device identifiers, advertising identifiers, country and approximate city information, gameplay activity, crash data, purchase status, and unique player account identifiers.
 
 Player Country and City
-We determine the player’s country and approximate city from the device’s IP address, using our own lookup service that runs on Cloudflare. The IP address is used only to answer the lookup and to protect the service from abuse. If the lookup is unavailable, we estimate the country from the device’s time zone setting.
+We determine the player’s country and approximate city from the device’s IP address, using our own lookup service that runs on Cloudflare. The IP address is used only to answer the lookup and to protect the service from abuse.
 We do not store the IP address. Only the resulting country and the most recent approximate city may be stored. The city is never shown to other players.
 We use the player’s country to:
 * Display the player’s country in their profile
