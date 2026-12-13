@@ -1,5 +1,5 @@
 Privacy Policy for Zatasha
-Effective Date: December 4, 2026
+Effective Date: December 14, 2026
 
 We developed Zatasha, a mobile game available on iOS and Android platforms. This Privacy Policy explains how we collect, use, and protect information when you use the game.
 
@@ -9,15 +9,14 @@ However, Zatasha and the third-party services used in the game may process certa
 
 Player Country and City
 We determine the player’s country and approximate city from the device’s IP address, using our own lookup service that runs on Cloudflare. The IP address is used only to answer the lookup and to protect the service from abuse.
-We do not store the IP address. Only the resulting country and the most recent approximate city may be stored. The city is never shown to other players.
+We do not store the IP address or the approximate city. Only the resulting country is stored. The city is never shown to other players.
 We use the player’s country to:
 * Display the player’s country in their profile
 * Rank players in regional leaderboards
 * Select, prioritize, or display in-game questions and content related to the player’s country
 * Analyze power-up usage trends by country
-* Offer country-specific promotions or deals
-* Deliver advertisements or promotional content relevant to the player’s region
-We may use the player’s approximate city to deliver advertisements, promotions, or offers relevant to the player’s area.
+* Set how often advertisements appear in the player’s region
+If we show our own advertisements, promotions, or offers in the future, they may be chosen by the player’s country or approximate city at that moment. For this, the place is read live from the lookup and is not stored for advertising.
 
 This information is not used to personally identify players.
 
@@ -47,7 +46,7 @@ On iOS devices, the game may request permission through Apple’s App Tracking T
 Allowing or denying tracking permission does not change the number of ads shown, but may affect the relevance of the ads displayed.
 Users can modify tracking permissions at any time through their device settings.
 Zatasha may also display direct advertisements, sponsored content, promotions, or offers from partners who work with us directly.
-These advertisements may be shown inside the game and may be based on general information such as the player’s country, approximate city, game version, or gameplay context.
+These advertisements may be shown inside the game and may be based on general information such as the player’s country or approximate city at that moment (read live, not stored for advertising), game version, or gameplay context.
 We do not share players’ names, email addresses, or phone numbers with direct advertisers.
 
 4. In-App Purchases
