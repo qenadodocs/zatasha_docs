@@ -1,5 +1,5 @@
 Privacy Policy for Zatasha
-Effective Date: December 14, 2026
+Effective Date: December 13, 2026
 
 We developed Zatasha, a mobile game available on iOS and Android platforms. This Privacy Policy explains how we collect, use, and protect information when you use the game.
 
@@ -30,6 +30,7 @@ These services may include:
 * Unity Diagnostics (crash and error reports)
 * Google Firebase (sign-in, game data and app security)
 * Cloudflare (runs our lookup service for the player’s country and approximate city)
+* OpenAI (checks the questions a player writes for private games before friends can play them; we ask the player first)
 These services may collect or process information such as:
 * Device identifiers
 * IP address
