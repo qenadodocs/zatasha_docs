@@ -1,5 +1,5 @@
 Privacy Policy for Zatasha
-Effective Date: December 13, 2026
+Effective Date: December 28, 2026
 
 We developed Zatasha, a mobile game available on iOS and Android platforms. This Privacy Policy explains how we collect, use, and protect information when you use the game.
 
@@ -67,10 +67,18 @@ This allows the game to:
 The account system uses unique player identifiers but does not require players to provide personal information such as name, email address, or phone number.
 
 6. Children’s Privacy
-Zatasha is designed to be a family-friendly game suitable for general audiences.
+Zatasha is a game for a general audience. Its age rating depends on the country and is shown on the game’s page in the app store.
 We do not knowingly request personal information such as name, email address, phone number, or physical address from children under the age of 13.
 If we become aware that personal information from a child has been collected unintentionally or without required consent, we will take appropriate steps to delete such information.
 If Zatasha is made available through a children’s or family program on an app store, we will configure advertising, tracking, and third-party services in accordance with applicable children’s privacy requirements and platform rules.
+
+Players in Brazil
+To follow Brazilian law, the game asks Google Play or the App Store for the player’s age range. The store may ask the player or a parent before sharing it.
+We use the answer only to apply the age rules. It stays on the device and is not sent to our servers.
+Unless the store says that the player is 18 or older:
+* We ask our advertising services to treat the player as a child and not to personalize ads
+* The time played each day is kept on the device for up to 7 days, so a parent can see it and set a daily limit
+* If a parent sets a PIN and limits in the game’s settings, we save these choices and a protected (hashed) form of the PIN with the player’s account
 
 7. Data Deletion
 Players can delete their game data directly from within the game using the Delete Account / Delete Data option.
